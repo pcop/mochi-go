@@ -2,6 +2,14 @@
 
 Q版粉彩漫畫風格的網頁圍棋遊戲，採「長條貓麻糬融合」棋子視覺與零後端依賴的純前端架構，專為想邊玩邊學圍棋的入門者設計。
 
+## 線上遊玩
+
+- https://pcop.github.io/mochi-go/
+
+## 自動佈署
+
+每次推送至 `main` 分支時，會透過 [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml) 自動執行單元測試、建置正式版本並佈署至 GitHub Pages（亦可於 GitHub Actions 頁面手動觸發）。
+
 ## 主要特色
 
 - **對戰模式與棋盤規格**
