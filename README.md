@@ -46,6 +46,15 @@ npm run test
 npm run build
 ```
 
+## 系統文件
+
+完整技術文件位於 [`docs/`](docs/README.md)：
+
+- [系統架構與資料設計](docs/architecture.md)
+- [圍棋規則引擎、AI 與教學資料設計](docs/game-engine-and-ai.md)
+- [視覺渲染、吉祥物與程序音效設計](docs/visual-and-audio-design.md)
+- [開發、測試與佈署指南](docs/development-and-deployment.md)
+
 ## 技術棧
 
 - React 18 + TypeScript + Vite
